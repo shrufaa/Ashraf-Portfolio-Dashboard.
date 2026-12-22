@@ -14,7 +14,7 @@ h1{font-size:25px;margin:0;font-weight:750}.sub{color:var(--muted);font-size:13p
 .k{color:var(--muted);font-size:12px}.v{font-size:24px;font-weight:750;letter-spacing:.2px;margin-top:5px}.small{font-size:12px;color:var(--muted);margin-top:4px}.positive{color:var(--green)}.negative{color:var(--red)}
 .notice{margin:15px 0;padding:13px 15px;border:1px solid #6c542b;background:#332a19;color:#ffdf9b;border-radius:12px;font-size:13px}
 .section{margin-top:16px;padding:18px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}h2{font-size:17px;margin:0}
-.actions{display:flex;gap:8px;align-items:center}button{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 12px;cursor:pointer}button:hover{border-color:var(--blue)}
+.actions{display:flex;gap:8px;align-items:center}button{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 12px;cursor:pointer}button:hover{border-color:var(--blue)}.download-link{display:inline-block;background:#1b3048;border:1px solid #385372;color:#dce9ff;border-radius:9px;padding:8px 12px;text-decoration:none;font-size:13px}.download-link:hover{border-color:var(--blue)}
 input{background:#0b1422;border:1px solid var(--line);border-radius:9px;padding:9px 11px;color:var(--text);min-width:160px}
 .table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:right}th{color:var(--muted);font-weight:600;background:#111c2b;position:sticky;top:0}tbody tr:hover{background:#ffffff08}.ticker{font-weight:750;color:#dce9ff}.pill{display:inline-block;border-radius:30px;padding:3px 8px;font-size:11px;background:#26364d;color:#cbd8e8}.muted{color:var(--muted)}
 .footer{margin-top:15px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -37,10 +37,11 @@ input{background:#0b1422;border:1px solid var(--line);border-radius:9px;padding:
   <label>ملف المراكز <input id="portfolio-file" type="file" accept=".csv,text/csv"></label>
   <label>ملف الأسعار <input id="market-file" type="file" accept=".csv,text/csv"></label>
   <button id="load-files">تحميل وعرض البيانات</button>
+  <a class="download-link" href="./prices_2026-12-22.csv" download>تنزيل أسعار Telda · 22 ديسمبر</a>
  </div>
  <div class="small" id="file-status">لم يتم اختيار الملفات بعد.</div>
 </div>
-<div id="notice" class="notice">اختر ملفي CSV لعرض محفظتك.</div>
+<div id="notice" class="notice">اختر ملف المراكز من جهازك، ويمكنك تنزيل ملف أسعار Telda المحدث بتاريخ 22 ديسمبر 2026 من الرابط أعلاه. ملف المراكز يبقى محلياً ولا يُرفع إلى أي خادم.</div>
 <section class="grid">
  <div class="card"><div class="k">إجمالي تكلفة الأسهم</div><div class="v" id="cost">—</div><div class="small">وفق متوسطات الشراء المسجلة</div></div>
  <div class="card"><div class="k">القيمة السوقية الحالية</div><div class="v" id="value">—</div><div class="small">وفق آخر سعر متاح في الملف</div></div>
