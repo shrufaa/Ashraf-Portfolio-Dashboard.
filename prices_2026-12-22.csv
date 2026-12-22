@@ -1,4 +1,4 @@
-﻿symbol,last_price,previous_close,change_percent,volume,retrieved_at,last_trade_at,market_status,price_status,bid,ask,source
+symbol,last_price,previous_close,change_percent,volume,retrieved_at,last_trade_at,market_status,price_status,bid,ask,source
 EGX30ETF,57.94,57.74,0.35,,2026-12-22T15:55:00+02:00,2026-12-22T14:08:59+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
 EGAL,278.20,279.00,-0.29,,2026-12-22T15:55:00+02:00,2026-12-22T14:29:32+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
 DOMT,22.14,22.14,0.00,,2026-12-22T15:55:00+02:00,2026-12-22T14:13:01+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
