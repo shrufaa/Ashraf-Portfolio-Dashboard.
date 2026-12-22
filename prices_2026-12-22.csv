@@ -1,0 +1,12 @@
+﻿symbol,last_price,previous_close,change_percent,volume,retrieved_at,last_trade_at,market_status,price_status,bid,ask,source
+EGX30ETF,57.94,57.74,0.35,,2026-12-22T15:55:00+02:00,2026-12-22T14:08:59+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+EGAL,278.20,279.00,-0.29,,2026-12-22T15:55:00+02:00,2026-12-22T14:29:32+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+DOMT,22.14,22.14,0.00,,2026-12-22T15:55:00+02:00,2026-12-22T14:13:01+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+MCQE,165.50,165.00,0.30,,2026-12-22T15:55:00+02:00,2026-12-22T14:12:31+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+MASR,6.02,6.09,-1.15,,2026-12-22T15:55:00+02:00,2026-12-22T14:28:18+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+JUFO,19.75,19.71,0.20,,2026-12-22T15:55:00+02:00,2026-12-22T14:14:54+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+MFPC,35.27,35.30,-0.08,,2026-12-22T15:55:00+02:00,2026-12-22T14:29:56+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+NINH,13.24,13.10,1.07,,2026-12-22T15:55:00+02:00,2026-12-22T14:28:01+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+ACAMD,1.59,1.61,-1.24,,2026-12-22T15:55:00+02:00,2026-12-22T14:29:55+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+VERT,3.63,3.78,-3.97,,2026-12-22T15:55:00+02:00,2026-12-22T14:14:04+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
+AMES,32.50,32.90,-1.22,,2026-12-22T15:55:00+02:00,2026-12-22T14:28:25+02:00,,last_trade_not_confirmed_official_close,,,Telda get_security
